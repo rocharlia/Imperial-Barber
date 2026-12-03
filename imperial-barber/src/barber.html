@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Imperial Barber | Barbearia</title>
+
+    <link rel="stylesheet" href="barber.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="barber.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header" id="header">
+
+        <a href="#inicio" class="logo">
+            <img src="logo-imperial.jpeg" alt="Imperial Barber" class="logo-img">
+        </a>
+
+         <nav class="navbar">
+    <a href="barber.html">INÍCIO</a>
+    <a href="sobre.html">SOBRE</a>
+    <a href="redes.html">REDES</a>
+        </nav>
+
+    </header>
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="subtitulo">ESTILO E TRADIÇÃO</span>
+
+            <h1>
+                SEU ESTILO.<br>
+                NOSSA <span>ASSINATURA.</span>
+            </h1>
+
+            <p>
+                Mais que um corte, uma experiência.
+                Seu visual merece o melhor.
+            </p>
+
+            <a href="#agendamento" class="btn-gold">
+                AGENDAR HORÁRIO
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>IMPERIAL BARBER</span>
+            <span>QUALIDADE • ESTILO • TRADIÇÃO</span>
+        </div>
+
+    </section>
+
+    <section class="apresentacao">
+
+        <div class="apresentacao-conteudo">
+
+            <span class="subtitulo">CONHEÇA A IMPERIAL</span>
+
+            <h2>
+                MAIS QUE UMA BARBEARIA,<br>
+                <span>UM ESTILO DE VIDA.</span>
+            </h2>
+
+            <p>
+                Aqui, cada detalhe faz a diferença.
+                Trabalhamos para oferecer qualidade,
+                cuidado e estilo em cada atendimento.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="agendamento" id="agendamento">
+
+        <div class="agendamento-titulo">
+
+            <span class="subtitulo">SEU MOMENTO</span>
+
+            <h2>
+                MARQUE SEU <span>HORÁRIO</span>
+            </h2>
+
+            <p>
+                Escolha o serviço, a data e o melhor horário para você.
+            </p>
+
+        </div>
+
+
+        <div class="agendamento-container">
+
+            <div class="agendamento-info">
+
+                <span class="subtitulo">IMPERIAL BARBER</span>
+
+                <h3>SEU VISUAL<br>EM BOAS MÃOS.</h3>
+
+                <p>
+                    Qualidade em cada detalhe.
+                    Escolha seu serviço e agende seu atendimento.
+                </p>
+
+                <div class="info-detalhe">
+                    <span>✦</span>
+                    Atendimento com qualidade
+                </div>
+
+                <div class="info-detalhe">
+                    <span>✦</span>
+                    Estilo e tradição
+                </div>
+
+            </div>
+
+            <form id="formAgendamento">
+
+                <h3>FAÇA SEU AGENDAMENTO</h3>
+
+                <p class="form-descricao">
+                    Preencha os dados para escolher seu horário.
+                </p>
+
+                <label for="servico">Escolha o serviço</label>
+
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione um serviço</option>
+                    <option value="Corte de cabelo">Corte de cabelo</option>
+                    <option value="Barba">Barba</option>
+                    <option value="Corte + Barba">Corte + Barba</option>
+                </select>
+
+
+                <label for="data">Escolha uma data</label>
+
+                <input
+                    type="date"
+                    id="data"
+                    name="data"
+                    required
+                >
+
+
+                <label for="horario">Horários disponíveis</label>
+
+                <select id="horario" name="horario" required>
+                    <option value="">Selecione uma data primeiro</option>
+                </select>
+
+
+                <label for="nome">Seu nome</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+
+                <label for="telefone">Telefone</label>
+
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(00) 00000-0000"
+                    required
+                >
+
+
+                <button type="submit" class="btn-gold btn-confirmar">
+                    CONFIRMAR AGENDAMENTO
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <a href="#inicio" class="logo-footer">
+            IMPERIAL <span>BARBER</span>
+        </a>
+
+        <p>ESTILO, QUALIDADE E TRADIÇÃO.</p>
+
+        <span class="footer-copy">
+            © 2026 Imperial Barber. Todos os direitos reservados.
+        </span>
+
+    </footer>
+
+</body>
+</html>

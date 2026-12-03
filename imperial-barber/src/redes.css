@@ -1,0 +1,341 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --preto: #0b0b0b;
+    --preto-claro: #151515;
+    --dourado: #c9a34a;
+    --branco: #ffffff;
+    --cinza: #aaaaaa;
+}
+
+body {
+    background: var(--preto);
+    color: var(--branco);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* CABEÇALHO */
+
+.redes-header {
+    width: 100%;
+    height: 90px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: transparent;
+    border-bottom: 1px solid transparent;
+    transition: 0.4s;
+}
+
+.redes-logo {
+    width: 110px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.redes-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: 0.4s;
+}
+
+.redes-header.scrolled {
+    height: 75px;
+    background: rgba(8, 8, 8, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201, 163, 74, 0.2);
+}
+
+.redes-header.scrolled .redes-logo img {
+    opacity: 0;
+    transform: scale(0.8);
+}
+
+.redes-navbar {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.redes-navbar a {
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.redes-navbar a:hover,
+.redes-navbar a.ativo {
+    color: var(--dourado);
+}
+
+/* APRESENTAÇÃO */
+
+.redes-principal {
+    padding: 150px 10% 90px;
+    background: var(--preto);
+}
+
+.redes-conteudo {
+    max-width: 850px;
+}
+
+.redes-subtitulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--dourado);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.linha-dourada {
+    width: 35px;
+    height: 2px;
+    background: var(--dourado);
+}
+
+.redes-conteudo h1 {
+    margin: 25px 0;
+    font-size: clamp(38px, 5vw, 55px);
+    line-height: 1.12;
+    font-weight: 800;
+}
+
+.redes-conteudo h1 span {
+    color: var(--dourado);
+}
+
+.redes-conteudo p {
+    max-width: 750px;
+    color: var(--cinza);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* CARTÕES DAS REDES */
+
+.redes-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.rede-card {
+    min-height: 235px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    background: #141414;
+    border: 1px solid rgba(201, 163, 74, 0.12);
+    color: var(--branco);
+    transition: 0.35s ease;
+}
+
+.rede-card:hover {
+    border-color: var(--dourado);
+    background: #191919;
+    transform: translateY(-5px);
+}
+
+.rede-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.rede-icone {
+    width: 25px;
+    height: 25px;
+    color: var(--dourado);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.rede-topo span {
+    color: var(--dourado);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.rede-card h2 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.rede-card p {
+    margin-bottom: 18px;
+    color: var(--cinza);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.rede-acao {
+    margin-top: auto;
+    padding-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #292929;
+    color: var(--dourado);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.rede-acao span {
+    font-size: 19px;
+    transition: transform 0.3s;
+}
+
+.rede-card:hover .rede-acao span {
+    transform: translate(4px, -4px);
+}
+
+/* RODAPÉ */
+
+.redes-footer {
+    padding: 45px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 17px;
+    background: #050505;
+    border-top: 1px solid rgba(201, 163, 74, 0.3);
+}
+
+.redes-footer a {
+    color: var(--branco);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.redes-footer a span {
+    color: var(--dourado);
+}
+
+.redes-footer p {
+    color: var(--dourado);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.redes-footer > span {
+    color: #777;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+
+    .redes-header {
+        padding: 0 5%;
+    }
+
+    .redes-navbar {
+        gap: 18px;
+    }
+
+    .redes-navbar a {
+        font-size: 12px;
+    }
+
+    .redes-principal {
+        padding: 140px 7% 70px;
+    }
+
+    .rede-card {
+        padding: 22px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 550px) {
+
+    .redes-header {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .redes-logo {
+        width: 75px;
+        height: 73px;
+    }
+
+    .redes-navbar {
+        gap: 12px;
+    }
+
+    .redes-navbar a {
+        font-size: 10px;
+    }
+
+    .redes-principal {
+        padding: 125px 7% 60px;
+    }
+
+    .redes-conteudo h1 {
+        font-size: 34px;
+    }
+
+    .redes-conteudo p {
+        font-size: 13px;
+    }
+
+    .redes-subtitulo {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .redes-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 30px;
+    }
+
+    .rede-card {
+        min-height: 215px;
+        padding: 25px;
+    }
+
+    .rede-card h2 {
+        font-size: 17px;
+    }
+
+    .redes-footer {
+        padding: 40px 15px;
+    }
+}
